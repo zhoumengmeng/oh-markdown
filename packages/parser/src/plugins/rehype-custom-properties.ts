@@ -94,6 +94,17 @@ const styleProperties: Array<
 
     // display
     ['hidden', { display: 'none' }],
+    ['invisible', {
+        border: 0,
+        clip: 'rect(0, 0, 0, 0)',
+        height: '1px',
+        width: 0,
+        margin: '-1px',
+        overflow: 'hidden',
+        padding: 0,
+        position: 'absolute',
+        whiteSpace: 'nowrap',
+    }],
 
     // others
     'cursor',
